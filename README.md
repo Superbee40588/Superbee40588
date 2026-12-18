@@ -35,16 +35,6 @@ I work on PlayStation firmware research, reverse engineering and low-level softw
 
 ---
 
-## `// kernel-map`
-
-<div align="center">
-
-<img src="./assets/kernel-map.svg" width="900" alt="Kernel read map - about 1% of the kernel read so far" />
-
-</div>
-
----
-
 ## `// focus`
 
 <table>
