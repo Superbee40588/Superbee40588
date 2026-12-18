@@ -8,8 +8,11 @@
   <a href="https://github.com/Superbee40588">
     <img src="https://img.shields.io/badge/GitHub-Superbee40588-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://github.com/Superbee40588/AFTERGLOW-Research">
+    <img src="https://img.shields.io/badge/Project-AFTERGLOW-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="AFTERGLOW Research" />
+  </a>
   <a href="https://github.com/Superbee40588/PS5-14.00-research">
-    <img src="https://img.shields.io/badge/Project-PS5%2014.00%20Research-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="PS5 14.00 Research" />
+    <img src="https://img.shields.io/badge/Project-PS5%2014.00-E10E26?style=for-the-badge&logo=playstation&logoColor=111111" alt="PS5 14.00 Research" />
   </a>
 </p>
 
@@ -23,12 +26,12 @@
 
 ```text
 Superbee40588 / superbee.exe
-> PS5 exploit development and reverse engineering
-> WebKit userland research and kernel R/W work on firmware 14.00
+> PS4 and PS5 firmware research and reverse engineering
+> WebKit analysis and kernel read/write strategy
 > Low-level systems, debugging and custom tooling
 ```
 
-I work on PlayStation 5 exploit research: WebKit userland chains, kernel R/W strategy and low-level tooling. My work is collected in [PS5-14.00-research](https://github.com/Superbee40588/PS5-14.00-research).
+I work on PlayStation firmware research, reverse engineering and low-level software. I maintain AFTERGLOW-Research for PS4 firmware work and PS5-14.00-research for the PS5 userland and kernel research.
 
 ---
 
@@ -38,22 +41,22 @@ I work on PlayStation 5 exploit research: WebKit userland chains, kernel R/W str
 <tr>
 <td width="50%" valign="top">
 
-### PS5 Exploit Research
-WebKit userland exploit development, firmware-specific offsets, heap layout work and returning ROP chains for affected PS5 firmware.
+### PS4 Firmware Research
+Firmware analysis, WebKit inspection and tooling for PS4 platforms, documented in AFTERGLOW-Research.
 
 </td>
 <td width="50%" valign="top">
 
-### Reverse Engineering
-Binary analysis, structure recovery and inspection of console software with IDA Pro and Ghidra.
+### PS5 Exploit Research
+WebKit userland exploit development, firmware-specific offsets, heap layout work and returning ROP chains for PS5 firmware 14.00.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### Kernel Research
-Kernel image diffing, syscall auditing, UAF and race analysis, and the search for a kernel read/write primitive.
+### Reverse Engineering
+Binary analysis, structure recovery and inspection of console software with IDA Pro and Ghidra.
 
 </td>
 <td width="50%" valign="top">
@@ -82,14 +85,29 @@ C, JavaScript and Python tooling for networking, payload handling and automation
 
 <tr>
 <td>
-  <a href="https://github.com/Superbee40588/PS5-14.00-research"><b>PS5-14.00-research</b></a>
+  <a href="https://github.com/Superbee40588/AFTERGLOW-Research"><b>AFTERGLOW-Research</b></a>
 </td>
 <td>
-  Research notes, tools and findings for PS5 firmware 14.00: WebKit userland chain, kernel recon, GPU stale-PTE kernel read and the kernel R/W strategy.
+  Independent PS4 firmware research: WebKit analysis, reverse engineering, development tools and technical documentation.
 </td>
 <td align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+</td>
+<td align="center">
+  <img src="https://img.shields.io/badge/PS4_Research-E10E26?style=flat-square&labelColor=111111" />
+</td>
+</tr>
+
+<tr>
+<td>
+  <a href="https://github.com/Superbee40588/PS5-14.00-research"><b>PS5-14.00-research</b></a>
+</td>
+<td>
+  PS5 firmware 14.00 research: WebKit userland chain, kernel recon, GPU stale-PTE kernel read and the kernel R/W strategy.
+</td>
+<td align="center">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111" />
 </td>
 <td align="center">
@@ -113,7 +131,6 @@ C, JavaScript and Python tooling for networking, payload handling and automation
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" />
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
 
 ### Environment
 

@@ -16,8 +16,8 @@
   <text class="mono" x="844" y="84" font-size="13" font-weight="700" fill="#E10E26">[ PROFILE ]</text>
   <text class="mono" x="844" y="116" font-size="13" fill="#A3A3A3">user      <tspan fill="#F5F5F5">superbee40588</tspan></text>
   <text class="mono" x="844" y="140" font-size="13" fill="#A3A3A3">alias     <tspan fill="#F5F5F5">superbee.exe</tspan></text>
-  <text class="mono" x="844" y="164" font-size="13" fill="#A3A3A3">focus     <tspan fill="#F5F5F5">ps5 / webkit / low-level</tspan></text>
-  <text class="mono" x="844" y="188" font-size="13" fill="#A3A3A3">firmware  <tspan fill="#F5F5F5">14.00</tspan></text>
+  <text class="mono" x="844" y="164" font-size="13" fill="#A3A3A3">focus     <tspan fill="#F5F5F5">ps4 / ps5 / webkit</tspan></text>
+  <text class="mono" x="844" y="188" font-size="13" fill="#A3A3A3">firmware  <tspan fill="#F5F5F5">afterglow / 14.00</tspan></text>
   <line x1="844" y1="210" x2="1120" y2="210" stroke="#2A2A2A"/>
   <text class="mono" x="844" y="230" font-size="12" fill="#737373">read the binary. follow the data.</text>
 </svg>
