@@ -162,6 +162,19 @@ C, JavaScript and Python tooling for networking, payload handling and automation
 
 ---
 
+## `// credits`
+
+Standing on the shoulders of:
+
+- **Andrew-dll** ([@Andriushkajs](https://github.com/Andrew-dll)) - [galberik-userland](https://github.com/Andrew-dll/galberik-userland), the WebKit userland chain my PS5 work builds on.
+- **mja00** - the public PS5 14.00 stale-GPU-PTE / PF_ROUTE KASLR [write-up](https://gist.github.com/mja00/f9c4c2d551e1d85cdaff38d8aad3a76e).
+- **MotoSquid** ([@motosquid](https://github.com/MotoSquid)) - the 14.00 kernel R/W path, PTE-remap debug unlock and probe harness in the public PS5-14.00-Debug-Menu work.
+- **timytookatimber** and **5a796d** - upstream Galberik offsets and testing.
+
+Full list, including the research corpora consulted, lives in `CREDITS.md` of the research repo.
+
+---
+
 <div align="center">
 
 ### `> read the binary, follow the data.`
